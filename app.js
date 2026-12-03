@@ -1295,7 +1295,7 @@ function initHeroCinema() {
       prevSlide.classList.add('is-leaving');
       window.setTimeout(() => {
         prevSlide.classList.remove('is-leaving');
-      }, 1750);
+      }, 950);
     }
 
     dots.forEach((dot, i) => {
@@ -1308,7 +1308,7 @@ function initHeroCinema() {
   const restartTimer = () => {
     clearInterval(reelTimer);
     if (!isPaused && !videoMode) {
-      reelTimer = setInterval(() => showSlide(activeIndex + 1), 6500);
+      reelTimer = setInterval(() => showSlide(activeIndex + 1), 2000);
     }
   };
 

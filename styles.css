@@ -350,7 +350,7 @@ a {
   position: absolute;
   inset: 0;
   opacity: 0;
-  transition: opacity 1.6s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1);
   pointer-events: none;
 }
 
@@ -419,13 +419,13 @@ a {
   object-fit: cover;
   object-position: 52% 32%;
   opacity: 0;
-  filter: blur(7px) brightness(1.05);
-  transform: scale(1.055);
+  filter: blur(6px) brightness(1.04);
+  transform: scale(1.045);
   z-index: 0;
   transition:
-    opacity 1.6s cubic-bezier(0.22, 1, 0.36, 1),
-    filter 1.75s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 7.2s cubic-bezier(0.16, 1, 0.3, 1);
+    opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 2.4s cubic-bezier(0.16, 1, 0.3, 1);
   will-change: transform, opacity, filter;
 }
 
@@ -446,13 +446,13 @@ a {
 
 .hero-slide.is-leaving {
   opacity: 0;
-  filter: blur(6px) brightness(1.04);
-  transform: scale(0.992);
+  filter: blur(5px) brightness(1.03);
+  transform: scale(0.994);
   z-index: 1;
   transition:
-    opacity 1.6s cubic-bezier(0.22, 1, 0.36, 1),
-    filter 1.6s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 1.8s cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 /* Soft luminous coastal mist bridging left atmosphere & right photo frame */
@@ -632,7 +632,7 @@ a {
   }
 
   .hero-section:not(.is-paused) .reel-dot.is-active .reel-progress {
-    animation: reel-fill 6.5s linear forwards;
+    animation: reel-fill 2s linear forwards;
   }
 }
 

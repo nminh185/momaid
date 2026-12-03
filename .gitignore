@@ -1,0 +1,9 @@
+# Netlify local state (never commit linked site metadata)
+.netlify/
+.env
+.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log

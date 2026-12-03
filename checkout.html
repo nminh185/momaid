@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thanh toán — mơ·maid swimwear | momaid.co</title>
+    <meta
+      name="description"
+      content="Hoàn tất đơn hàng đồ bơi thiết kế mơ·maid — giao hàng toàn quốc, hỗ trợ đổi size trong 7 ngày."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="checkout-page">
+    <a class="skip-link" href="#checkout-main">Chuyển tới biểu mẫu thanh toán</a>
+
+    <!-- Minimalist Laser-Aligned Checkout Header -->
+    <header class="site-header checkout-header">
+      <div class="container checkout-header-inner">
+        <a href="index.html" class="checkout-back-link">
+          <span aria-hidden="true">←</span>
+          <span>Tiếp tục mua sắm</span>
+        </a>
+
+        <a href="index.html" class="brand-logo checkout-logo" aria-label="mơ·maid swimwear trang chủ">
+          <span class="logo-word">mơ·maid</span>
+          <span class="logo-star" aria-hidden="true">✧</span>
+        </a>
+
+        <span class="checkout-secure-note">Thanh toán an toàn</span>
+      </div>
+    </header>
+
+    <!-- Checkout Progress Steps -->
+    <div class="checkout-steps-bar" aria-label="Tiến trình đặt hàng">
+      <div class="container checkout-steps-inner">
+        <a href="index.html#catalog" class="step-crumb is-done">01. Chọn mẫu</a>
+        <span class="step-arrow" aria-hidden="true">→</span>
+        <span class="step-crumb is-current" id="step-checkout-label">02. Thông tin &amp; Thanh toán</span>
+        <span class="step-arrow" aria-hidden="true">→</span>
+        <span class="step-crumb" id="step-complete-label">03. Hoàn tất</span>
+      </div>
+    </div>
+
+    <main id="checkout-main" class="checkout-main">
+      <div class="container">
+        <!-- Empty Cart View -->
+        <section id="checkout-empty" class="checkout-state-card" hidden>
+          <p class="eyebrow">SHOPPING BAG</p>
+          <h1 class="section-heading">Giỏ hàng của bạn <em>đang trống</em></h1>
+          <p class="checkout-state-sub">
+            Hãy quay lại bộ sưu tập mơ·maid để chọn những thiết kế đồ bơi yêu thích trước khi thanh toán.
+          </p>
+          <a href="index.html#catalog" class="btn-noir">Khám phá bộ sưu tập →</a>
+        </section>
+
+        <!-- Main 2-Column Checkout Form + Order Summary -->
+        <section id="checkout-workspace" class="checkout-grid" hidden>
+          <div class="checkout-form-col">
+            <div class="checkout-intro">
+              <p class="eyebrow">CHECKOUT · ĐẶT HÀNG TRỰC TIẾP</p>
+              <h1 class="checkout-h1">Thông tin giao hàng &amp; thanh toán</h1>
+            </div>
+
+            <form id="checkout-form" class="checkout-page-form" novalidate>
+              <!-- 1. Contact Info -->
+              <fieldset class="checkout-block">
+                <legend class="block-legend">01 · Thông tin liên hệ</legend>
+
+                <div class="form-row-1">
+                  <div class="form-field">
+                    <label for="co-name">Họ và tên người nhận *</label>
+                    <span id="co-name-hint" class="field-hint">Nhập đầy đủ họ tên để đơn vị giao hàng liên hệ</span>
+                    <input
+                      type="text"
+                      id="co-name"
+                      name="fullname"
+                      autocomplete="name"
+                      required
+                      minlength="2"
+                      placeholder="Nguyễn Minh Anh"
+                      aria-describedby="co-name-hint"
+                      data-error="co-name-error"
+                    />
+                    <div id="co-name-error" class="field-error">
+                      <span role="img" aria-label="Lỗi">!</span> Vui lòng nhập họ và tên người nhận.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-field">
+                    <label for="co-phone">Số điện thoại *</label>
+                    <span id="co-phone-hint" class="field-hint">Dùng để xác nhận đơn &amp; số đo qua Zalo/SMS</span>
+                    <input
+                      type="tel"
+                      id="co-phone"
+                      name="phone"
+                      autocomplete="tel"
+                      inputmode="tel"
+                      required
+                      pattern="[0-9+\s\-\(\)]{9,15}"
+                      placeholder="0901 234 567"
+                      aria-describedby="co-phone-hint"
+                      data-error="co-phone-error"
+                    />
+                    <div id="co-phone-error" class="field-error">
+                      <span role="img" aria-label="Lỗi">!</span> Vui lòng nhập số điện thoại hợp lệ (9–15 chữ số).
+                    </div>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="co-email">Email nhận xác nhận</label>
+                    <span id="co-email-hint" class="field-hint">Định dạng: tenban@example.com (không bắt buộc)</span>
+                    <input
+                      type="email"
+                      id="co-email"
+                      name="email"
+                      autocomplete="email"
+                      placeholder="minhanh@example.com"
+                      aria-describedby="co-email-hint"
+                      data-error="co-email-error"
+                    />
+                    <div id="co-email-error" class="field-error">
+                      <span role="img" aria-label="Lỗi">!</span> Vui lòng nhập email đúng định dạng (ví dụ: tenban@example.com).
+                    </div>
+                  </div>
+                </div>
+              </fieldset>
+
+              <!-- 2. Delivery Address -->
+              <fieldset class="checkout-block">
+                <legend class="block-legend">02 · Địa chỉ nhận hàng</legend>
+
+                <div class="form-row-1">
+                  <div class="form-field">
+                    <label for="co-address">Địa chỉ chi tiết (Số nhà, đường, phường/xã, quận/huyện) *</label>
+                    <textarea
+                      id="co-address"
+                      name="address"
+                      rows="2"
+                      autocomplete="street-address"
+                      required
+                      minlength="6"
+                      placeholder="Ví dụ: 128 Nguyễn Huệ, Phường Bến Nghé, Quận 1"
+                      data-error="co-address-error"
+                    ></textarea>
+                    <div id="co-address-error" class="field-error">
+                      <span role="img" aria-label="Lỗi">!</span> Vui lòng nhập địa chỉ giao hàng đầy đủ.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-field">
+                    <label for="co-city">Tỉnh / Thành phố *</label>
+                    <input
+                      type="text"
+                      id="co-city"
+                      name="city"
+                      autocomplete="address-level1"
+                      required
+                      placeholder="TP. Hồ Chí Minh"
+                      data-error="co-city-error"
+                    />
+                    <div id="co-city-error" class="field-error">
+                      <span role="img" aria-label="Lỗi">!</span> Vui lòng nhập Tỉnh hoặc Thành phố.
+                    </div>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="co-note">Ghi chú số đo 3 vòng / giao hàng</label>
+                    <input
+                      type="text"
+                      id="co-note"
+                      name="note"
+                      autocomplete="off"
+                      placeholder="VD: Vòng 1 83 - Eo 64, giao giờ hành chính"
+                    />
+                  </div>
+                </div>
+              </fieldset>
+
+              <!-- 3. Shipping Method -->
+              <fieldset class="checkout-block">
+                <legend class="block-legend">03 · Phương thức vận chuyển</legend>
+                <div class="option-cards">
+                  <label class="choice-card">
+                    <input type="radio" name="shipping" value="standard" checked />
+                    <span class="choice-body">
+                      <strong>Giao tiêu chuẩn toàn quốc</strong>
+                      <span>Dự kiến 2–3 ngày · Miễn phí cho đơn từ 999.000₫</span>
+                    </span>
+                    <span class="choice-price" id="standard-ship-label">30.000₫</span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input type="radio" name="shipping" value="express" />
+                    <span class="choice-body">
+                      <strong>Giao nhanh nội thành TP.HCM</strong>
+                      <span>Nhận trong ngày (2–4 tiếng sau khi xác nhận)</span>
+                    </span>
+                    <span class="choice-price">45.000₫</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <!-- 4. Payment Method -->
+              <fieldset class="checkout-block">
+                <legend class="block-legend">04 · Phương thức thanh toán</legend>
+                <div class="option-cards">
+                  <label class="choice-card">
+                    <input type="radio" name="payment" value="Chuyển khoản VietQR" checked />
+                    <span class="choice-body">
+                      <strong>Chuyển khoản VietQR (Ưu tiên đóng gói)</strong>
+                      <span>Hiển thị mã QR &amp; thông tin chuyển khoản ngay sau khi xác nhận</span>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input type="radio" name="payment" value="Thanh toán khi nhận hàng (COD)" />
+                    <span class="choice-body">
+                      <strong>Thanh toán khi nhận hàng (COD)</strong>
+                      <span>Kiểm tra kiện hàng nguyên vẹn rồi thanh toán trực tiếp cho shipper</span>
+                    </span>
+                  </label>
+
+                  <label class="choice-card">
+                    <input type="radio" name="payment" value="Ví điện tử MoMo" />
+                    <span class="choice-body">
+                      <strong>Ví điện tử MoMo</strong>
+                      <span>Quét mã nhanh, xác nhận đơn tức thì</span>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="checkout-submit-row">
+                <button type="submit" class="btn-noir full-width checkout-submit-btn" id="place-order-btn">
+                  Hoàn tất đặt hàng
+                </button>
+                <p class="checkout-policy-note">
+                  ✧ Hỗ trợ đổi size trong 7 ngày kể từ khi nhận hàng · Bảo mật thông tin tuyệt đối.
+                </p>
+              </div>
+            </form>
+          </div>
+
+          <!-- Sticky Right Summary Column -->
+          <aside class="checkout-summary-col" aria-label="Tóm tắt đơn hàng">
+            <div class="summary-card">
+              <div class="summary-card-head">
+                <span class="modal-eyebrow">ORDER SUMMARY</span>
+                <h2>Đơn hàng của bạn (<span id="summary-item-count">0</span>)</h2>
+              </div>
+
+              <div class="freeship-bar summary-freeship" id="checkout-freeship-bar"></div>
+
+              <div class="summary-items-list" id="summary-items-list"></div>
+
+              <div class="promo-row summary-promo">
+                <input
+                  type="text"
+                  id="checkout-promo-input"
+                  class="promo-input"
+                  placeholder="Mã ưu đãi (MOMAID90S)"
+                  aria-label="Mã ưu đãi"
+                />
+                <button type="button" class="promo-apply-btn" id="checkout-apply-promo">
+                  Áp dụng
+                </button>
+              </div>
+
+              <div class="summary-lines summary-totals" id="summary-totals"></div>
+            </div>
+          </aside>
+        </section>
+
+        <!-- Full-Page Luxury Order Confirmation View -->
+        <section id="checkout-success" class="checkout-success-card" hidden aria-live="polite">
+          <div class="success-head">
+            <span class="eyebrow">ORDER CONFIRMED · ĐẶT HÀNG THÀNH CÔNG</span>
+            <h1 class="section-heading">Cảm ơn bạn đã chọn <em>mơ·maid</em></h1>
+            <p class="checkout-state-sub">
+              Đội ngũ mơ·maid đã nhận đơn hàng của bạn và sẽ liên hệ xác nhận trong vòng 15 phút.
+            </p>
+          </div>
+
+          <div class="success-details-grid" id="success-details"></div>
+
+          <div class="success-actions">
+            <a href="index.html" class="btn-noir">Quay lại trang chủ mơ·maid</a>
+            <a href="index.html#catalog" class="btn-outline">Tiếp tục xem bộ sưu tập</a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <div class="toast-region" id="toast-region" role="status" aria-live="polite"></div>
+
+    <script type="module" src="checkout.js"></script>
+  </body>
+</html>

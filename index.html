@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mơmaid — Designer Swimwear &amp; Resort | momaid.co</title>
+    <meta
+      name="description"
+      content="In an ocean full of fish, be a mermaid. Đồ bơi thiết kế & chế tác tại Việt Nam — nữ tính, tinh tế với chất liệu cao cấp chuẩn phom dáng."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#catalog">Chuyển thẳng đến bộ sưu tập</a>
+
+    <!-- Whisper-Quiet Luxury Top Ribbon -->
+    <div class="top-ribbon" role="region" aria-label="Thông tin dịch vụ Mơmaid">
+      <div class="container ribbon-inner">
+        <span>Miễn phí vận chuyển từ 999.000₫</span>
+        <span class="ribbon-sep ribbon-desktop-only" aria-hidden="true">✧</span>
+        <span class="ribbon-desktop-only">Thiết kế &amp; chế tác tại Việt Nam</span>
+        <span class="ribbon-sep" aria-hidden="true">✧</span>
+        <span>Đổi size trong 7 ngày</span>
+      </div>
+    </div>
+
+    <!-- Refined Laser-Aligned Luxury Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="header-left">
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="open-mobile-nav-btn"
+            aria-label="Mở menu điều hướng"
+          >
+            <span aria-hidden="true">☰</span>
+          </button>
+          <a href="#top" class="brand-logo" aria-label="mơ·maid swimwear trang chủ">
+            <span class="logo-word">mơ·maid</span>
+            <span class="logo-star" aria-hidden="true">✧</span>
+          </a>
+        </div>
+
+        <nav class="main-nav" aria-label="Điều hướng chính">
+          <a href="#catalog">Sản Phẩm</a>
+          <a href="#materials">Chất Liệu</a>
+          <a href="#about">Về Mơmaid</a>
+          <a href="#lookbook">Lookbook</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="header-text-btn"
+            id="open-size-finder-nav"
+            aria-label="Mở công cụ tư vấn chọn size"
+          >
+            Bảng Size
+          </button>
+
+          <button
+            type="button"
+            class="header-icon-btn"
+            id="open-wishlist-btn"
+            aria-label="Mở danh sách yêu thích"
+          >
+            <span aria-hidden="true">♡</span>
+            <span class="header-count" id="wishlist-count">0</span>
+          </button>
+
+          <button
+            type="button"
+            class="header-bag-btn"
+            id="open-cart-btn"
+            aria-label="Mở giỏ hàng"
+          >
+            <span>Giỏ hàng</span>
+            <span class="bag-count" id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Living Ocean Cinema Hero (Framed Editorial Portraits + Soft Feathered Transition) -->
+      <section class="hero-section" id="hero-section" data-active-slide="0">
+        <div class="hero-media-wrap">
+          <!-- Luminous color-matched ocean backdrop (left frame) -->
+          <div class="hero-atmosphere" aria-hidden="true"></div>
+
+          <!-- 3-Scene Authentic Campaign Reel (right frame with sinusoidal soft feather) -->
+          <div class="hero-slides" id="hero-slides">
+            <img
+              src="assets/images/real/hero-blueline.jpg"
+              alt="Người mẫu mơ·maid mặc áo tắm xanh biển Blueline giữa làn nước xanh ngọc"
+              class="hero-slide is-active"
+              data-slide="0"
+              width="820"
+              height="1024"
+              fetchpriority="high"
+            />
+            <img
+              src="assets/images/real/hero-cover.jpg"
+              alt="Người mẫu mơ·maid mặc đồ bơi Ziptide hồng phấn bên bờ biển xanh ngọc"
+              class="hero-slide"
+              data-slide="1"
+              width="819"
+              height="1024"
+              fetchpriority="low"
+              loading="lazy"
+            />
+            <img
+              src="assets/images/real/hero-float.jpg"
+              alt="Người mẫu mơ·maid thả mình bồng bềnh giữa làn nước biển xanh trong Đảo Phú Quý"
+              class="hero-slide"
+              data-slide="2"
+              width="819"
+              height="1024"
+              fetchpriority="low"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Soft luminous coastal mist bridging left & right frames -->
+          <div class="hero-frame-bridge" aria-hidden="true"></div>
+
+          <!-- Living ocean caustics + 35mm photographic sun-path water bokeh glitter -->
+          <div class="hero-caustics" id="hero-caustics" aria-hidden="true"></div>
+          <div class="hero-glitter" id="hero-glitter" aria-hidden="true"></div>
+
+          <video
+            id="hero-video"
+            class="hero-bg-video"
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="assets/images/real/hero-blueline.jpg"
+            aria-label="Video chiến dịch Mơmaid"
+            hidden
+          >
+            <source src="assets/video/hero.mp4" type="video/mp4" />
+          </video>
+
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="container hero-content">
+          <div class="hero-copy">
+            <p class="eyebrow-light hero-reveal reveal-1">
+              SWIMWEAR ATELIER · ĐẢO PHÚ QUÝ &amp; SAIGON
+            </p>
+            <h1 class="hero-title hero-reveal reveal-2">
+              <span class="hero-line-1">In an ocean full of fish,</span>
+              <em>be a mơ·maid.</em>
+            </h1>
+            <p class="hero-lead hero-reveal reveal-3">
+              Những đường cắt tối giản tôn trọn đường cong mềm mại — tự do dưới nắng biển,
+              óng ánh khi hoàng hôn buông và bền dáng qua từng mùa hè.
+            </p>
+            <div class="hero-actions hero-reveal reveal-4">
+              <a href="#catalog" class="btn-ivory btn-shimmer">Khám phá bộ sưu tập</a>
+              <button type="button" class="btn-ghost-light" id="open-size-finder-hero">
+                Bảng Size 3 Vòng
+              </button>
+            </div>
+          </div>
+
+          <!-- Minimalist Campaign Film-Reel Switcher & WCAG Pause/Play Control -->
+          <div class="hero-reel-controls" aria-label="Điều khiển ảnh chiến dịch Hero">
+            <div class="reel-dots" role="tablist" aria-label="Chọn khung hình chiến dịch">
+              <button
+                type="button"
+                role="tab"
+                aria-selected="true"
+                class="reel-dot is-active"
+                data-hero-goto="0"
+                aria-label="Khung hình 01: Blueline Lagoon"
+              >
+                <span class="reel-num">01</span>
+                <span class="reel-track"><span class="reel-progress"></span></span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                class="reel-dot"
+                data-hero-goto="1"
+                aria-label="Khung hình 02: Ziptide Rose"
+              >
+                <span class="reel-num">02</span>
+                <span class="reel-track"><span class="reel-progress"></span></span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                class="reel-dot"
+                data-hero-goto="2"
+                aria-label="Khung hình 03: Phú Quý Floating"
+              >
+                <span class="reel-num">03</span>
+                <span class="reel-track"><span class="reel-progress"></span></span>
+              </button>
+            </div>
+
+            <button
+              type="button"
+              class="hero-motion-toggle"
+              id="hero-motion-toggle"
+              aria-label="Tạm dừng chuyển cảnh Hero"
+              title="Tạm dừng chuyển cảnh"
+            >
+              ❚❚
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Curated Storefront & Effortless Discovery -->
+      <section class="catalog-section" id="catalog" aria-labelledby="catalog-heading">
+        <div class="container">
+          <div class="section-intro">
+            <p class="eyebrow">THE COLLECTION</p>
+            <h2 id="catalog-heading" class="section-heading">
+              Chọn phom dáng <em>thuộc về bạn</em>
+            </h2>
+          </div>
+
+          <!-- Whisper-Quiet Luxury Filter Workbench -->
+          <div class="filter-bar" role="search" aria-label="Tìm kiếm và lọc sản phẩm Mơmaid">
+            <div class="category-tabs" id="category-filters" role="group" aria-label="Danh mục kiểu dáng">
+              <button type="button" class="tab-btn is-active" data-filter-type="category" data-value="all">
+                Tất cả <span>(8)</span>
+              </button>
+              <button type="button" class="tab-btn" data-filter-type="category" data-value="bikini">
+                Bikini hai mảnh
+              </button>
+              <button type="button" class="tab-btn" data-filter-type="category" data-value="longsleeve">
+                Dài tay chống nắng
+              </button>
+              <button type="button" class="tab-btn" data-filter-type="category" data-value="onepiece">
+                Áo tắm liền thân
+              </button>
+            </div>
+
+            <div class="filter-controls-row">
+              <div class="search-underline">
+                <span class="search-glyph" aria-hidden="true">⌕</span>
+                <label for="catalog-search" class="sr-only">Tìm thiết kế đồ bơi</label>
+                <input
+                  type="search"
+                  id="catalog-search"
+                  class="search-field"
+                  placeholder="Tìm Ziptide, Sea Grass, Midnight Rain, Pink Beach, dài tay..."
+                  autocomplete="off"
+                />
+              </div>
+
+              <div class="filter-selects">
+                <div class="select-group">
+                  <label for="coverage-select" class="sr-only">Độ che phủ</label>
+                  <span class="select-shell">
+                    <select id="coverage-select" class="luxury-select" aria-label="Lọc theo độ che phủ">
+                      <option value="all">Độ che phủ: Tất cả</option>
+                      <option value="modest">Kín đáo / Che bụng</option>
+                      <option value="balanced">Cân đối tôn dáng</option>
+                      <option value="bold">Cắt xẻ quyến rũ</option>
+                    </select>
+                  </span>
+                </div>
+
+                <div class="select-group">
+                  <label for="mood-select" class="sr-only">Sắc thái</label>
+                  <span class="select-shell">
+                    <select id="mood-select" class="luxury-select" aria-label="Lọc theo sắc thái">
+                      <option value="all">Sắc thái: Tất cả</option>
+                      <option value="fresh">Tươi mát Coastal</option>
+                      <option value="classic">Tối giản Classic</option>
+                      <option value="disco">Hoàng hôn &amp; Ánh nắng</option>
+                      <option value="noir">Sắc sảo Noir</option>
+                    </select>
+                  </span>
+                </div>
+
+                <div class="select-group">
+                  <label for="size-select" class="sr-only">Kích cỡ</label>
+                  <span class="select-shell">
+                    <select id="size-select" class="luxury-select" aria-label="Lọc theo kích cỡ">
+                      <option value="all">Size: Tất cả</option>
+                      <option value="S">Size S</option>
+                      <option value="M">Size M</option>
+                      <option value="L">Size L</option>
+                    </select>
+                  </span>
+                </div>
+
+                <div class="select-group">
+                  <label for="catalog-sort" class="sr-only">Sắp xếp</label>
+                  <span class="select-shell">
+                    <select id="catalog-sort" class="luxury-select" aria-label="Sắp xếp sản phẩm">
+                      <option value="featured">Sắp xếp: Nổi bật</option>
+                      <option value="bestseller">Được yêu thích</option>
+                      <option value="price-asc">Giá tăng dần</option>
+                      <option value="price-desc">Giá giảm dần</option>
+                    </select>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="filter-status-row">
+              <p class="results-summary" id="results-count" aria-live="polite">
+                Hiển thị <strong>8</strong> thiết kế
+              </p>
+              <div class="status-links">
+                <button type="button" class="inline-link" id="reset-filters-btn" hidden>
+                  Đặt lại bộ lọc
+                </button>
+                <button type="button" class="inline-link is-accent" id="open-size-finder-inline">
+                  Tư vấn chọn size theo số đo →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Editorial 4-Column Product Grid -->
+          <div class="product-grid" id="product-grid" aria-live="polite"></div>
+
+          <!-- Empty State -->
+          <div class="empty-state" id="empty-state" hidden>
+            <p class="empty-serif">Chưa tìm thấy thiết kế phù hợp tiêu chí này.</p>
+            <p class="empty-sub">Hãy thử bỏ bớt một điều kiện lọc hoặc khám phá toàn bộ bộ sưu tập.</p>
+            <button type="button" class="btn-noir" id="empty-reset-btn">
+              Xem tất cả thiết kế
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================ -->
+      <!-- SIGNATURE SECTION: CHẤT LIỆU & CHẾ TÁC (NOIR ATELIER)            -->
+      <!-- ================================================================ -->
+      <section class="materials-section" id="materials" aria-labelledby="materials-heading">
+        <div class="container">
+          <div class="materials-head">
+            <div>
+              <p class="eyebrow-light">THE ATELIER · MATERIALITY &amp; CRAFT</p>
+              <h2 id="materials-heading" class="section-heading light">
+                Chất liệu chạm da — <em>tinh xảo từ từng sợi dệt</em>
+              </h2>
+            </div>
+            <p class="materials-lead">
+              Một bộ đồ bơi đẹp bắt đầu từ cảm giác tự tin khi chạm lên làn da. Mọi chất liệu tại
+              Mơmaid đều được tuyển chọn khắt khe về độ mịn, khả năng giữ phom và độ bền trước nắng
+              gió đại dương.
+            </p>
+          </div>
+
+          <div class="materials-layout">
+            <!-- Interactive Fabric Selector List -->
+            <div class="material-tabs" id="material-tabs" role="tablist" aria-label="Các dòng chất liệu Mơmaid"></div>
+
+            <!-- Active Fabric Tactile Detail Stage -->
+            <div class="material-stage" id="material-stage" role="tabpanel" aria-live="polite"></div>
+          </div>
+
+          <!-- Atelier Craftsmanship Pillars -->
+          <div class="craft-pillars">
+            <div class="pillar-item">
+              <span class="pillar-num">UPF 50+</span>
+              <span class="pillar-label">Bảo vệ làn da trước tia UV dưới nắng biển nhiệt đới</span>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-num">2-Layer</span>
+              <span class="pillar-label">May lót hai lớp liền mạch, tuyệt đối không xuyên thấu khi ướt</span>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-num">4-Way</span>
+              <span class="pillar-label">Đàn hồi bốn chiều, giữ trọn đường cong mà không hằn da</span>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-num">Atelier VN</span>
+              <span class="pillar-label">Cắt rập &amp; hoàn thiện thủ công chuẩn tỷ lệ phụ nữ Việt</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us Section (Về Mơmaid) -->
+      <section class="about-section" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-editorial">
+              <p class="eyebrow">ABOUT US · VỀ MƠMAID</p>
+              <h2 id="about-heading" class="section-heading">
+                Sinh ra cho những cô gái yêu biển — <em>và yêu chính đường cong của mình</em>
+              </h2>
+              <p class="about-lead">
+                Mơmaid bắt đầu từ Đảo Phú Quý với niềm tin giản dị: đồ bơi không chỉ để che chắn
+                hay phô diễn, mà để bạn cảm thấy nhẹ nhõm, tự tin và rực rỡ nhất trong chính làn da
+                của mình.
+              </p>
+              <p class="about-body">
+                Thay vì sản xuất đại trà theo rập ngoại nhập, từng đường cắt ngực, độ cong cạp quần
+                và lớp lót mềm mại của Mơmaid đều được căn chỉnh riêng theo tỷ lệ hình thể phụ nữ
+                Việt. Nuôi dưỡng từ nhịp sống biển đảo tự do tại
+                <strong>Đảo Phú Quý (@momaid.homestay)</strong> và đồng hành cùng những cô gái từ
+                biển về phố tại TP.HCM, mỗi bộ sưu tập mang trọn nét nữ tính, sắc sảo và ánh sáng
+                của một mùa hè bất tận.
+              </p>
+
+              <div class="about-signature">
+                <span class="signature-quote">“In an ocean full of fish, be a mermaid.”</span>
+                <span class="signature-meta">MƠMAID STUDIO · ĐẢO PHÚ QUÝ &amp; TP.HCM</span>
+              </div>
+
+              <div class="about-actions">
+                <a href="#materials" class="btn-noir">Khám phá chất liệu</a>
+                <a
+                  href="https://www.instagram.com/momaid.co/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-outline"
+                >
+                  Instagram @momaid.co ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="about-media-col">
+              <div class="about-photo-frame">
+                <img
+                  src="assets/images/homestay-phuquy.jpg"
+                  alt="Không gian ban công hướng biển xanh ngọc đầy nắng tại Mơmaid Homestay Đảo Phú Quý"
+                  class="about-img"
+                  width="1024"
+                  height="768"
+                  loading="lazy"
+                />
+              </div>
+              <p class="about-caption">
+                Đảo Phú Quý · @momaid.homestay — nơi mọi thiết kế được thử nghiệm dưới nắng gió thật.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-pillars">
+            <div class="about-pillar">
+              <span class="about-pillar-num">01</span>
+              <h3>Chuẩn Phom Á Đông</h3>
+              <p>Rập thiết kế riêng cho vóc dáng phụ nữ Việt — ôm nâng dịu dàng, không hằn da hay tuột dây khi xuống nước.</p>
+            </div>
+            <div class="about-pillar">
+              <span class="about-pillar-num">02</span>
+              <h3>Chế Tác Tại Việt Nam</h3>
+              <p>Từng đường may giấu chỉ và lớp lót 2 tầng được hoàn thiện tỉ mỉ tại Việt Nam, kiểm chứng độ ôm phom trực tiếp giữa biển đảo.</p>
+            </div>
+            <div class="about-pillar">
+              <span class="about-pillar-num">03</span>
+              <h3>Tự Do &amp; Bền Dáng</h3>
+              <p>Thiết kế vượt qua xu hướng nhất thời để bạn có thể mặc lại mùa hè này sang mùa hè khác với chất liệu bền màu.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Three Moods Editorial Lookbook Triptych -->
+      <section class="lookbook-section" id="lookbook" aria-labelledby="lookbook-heading">
+        <div class="container">
+          <div class="section-intro">
+            <p class="eyebrow">EDITORIAL MOODS</p>
+            <h2 id="lookbook-heading" class="section-heading">
+              Ba sắc thái của <em>một mùa hè bất tận</em>
+            </h2>
+          </div>
+
+          <div class="moods-grid" id="moods-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Refined Noir Silk Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">mơ·maid <span>✧</span></div>
+          <p class="footer-quote">In an ocean full of fish, be a mermaid.</p>
+          <p class="footer-sub">
+            Thiết kế &amp; sản xuất tại Việt Nam · Đặt trực tiếp tại website để nhận ưu đãi tốt nhất
+            và tư vấn chọn phom riêng.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Sản Phẩm</h3>
+          <ul>
+            <li><a href="#catalog" data-quick-filter="category:bikini">Bikini hai mảnh</a></li>
+            <li><a href="#catalog" data-quick-filter="category:longsleeve">Dài tay chống nắng</a></li>
+            <li><a href="#catalog" data-quick-filter="category:onepiece">Áo tắm liền thân</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Trải Nghiệm</h3>
+          <ul>
+            <li><a href="#about">Về Mơmaid</a></li>
+            <li><a href="#materials">Chất liệu &amp; Chế tác</a></li>
+            <li><button type="button" class="footer-link-btn" id="footer-size-btn">Bảng Size 3 Vòng</button></li>
+            <li><button type="button" class="footer-link-btn" id="footer-wishlist-btn">Danh sách yêu thích</button></li>
+            <li><button type="button" class="footer-link-btn" id="footer-cart-btn">Giỏ hàng của bạn</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Chăm Sóc &amp; Kết Nối</h3>
+          <ul>
+            <li>
+              <a href="https://www.instagram.com/momaid.co/" target="_blank" rel="noopener noreferrer">
+                Instagram @momaid.co ↗
+              </a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/momaid.co" target="_blank" rel="noopener noreferrer">
+                Facebook @momaid.co ↗
+              </a>
+            </li>
+            <li><span>Hotline: 077 286 7049</span></li>
+            <li><span>Email: momaid.co@gmail.com</span></li>
+            <li><span>Mã ưu đãi web: <code>MOMAID90S</code></span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <span>© 2026 mơmaid swimwear · momaid.co</span>
+        <span>PHÚ QUÝ ISLAND · SAIGON</span>
+      </div>
+    </footer>
+
+    <!-- Subtle Live Toast -->
+    <div class="toast-region" id="toast-region" role="status" aria-live="polite"></div>
+
+    <!-- ================================================================ -->
+    <!-- NATIVE MODAL DIALOGS (closedby="any" + modern-web-guidance)      -->
+    <!-- ================================================================ -->
+
+    <!-- 1. Product Quick-View Modal -->
+    <dialog
+      id="product-dialog"
+      class="modal-dialog product-modal"
+      closedby="any"
+      aria-labelledby="product-modal-title"
+    >
+      <div class="modal-shell">
+        <div class="modal-topbar">
+          <span class="modal-eyebrow" id="product-modal-kicker">MƠMAID ATELIER</span>
+          <form method="dialog">
+            <button
+              type="submit"
+              class="modal-close-btn"
+              aria-label="Đóng chi tiết sản phẩm"
+              autofocus
+            >
+              ✕
+            </button>
+          </form>
+        </div>
+        <div class="product-modal-body" id="product-modal-body"></div>
+      </div>
+    </dialog>
+
+    <!-- 2. Size Chart & 3-Vòng Fit Consultant Dialog -->
+    <dialog
+      id="size-dialog"
+      class="modal-dialog size-modal"
+      closedby="any"
+      aria-labelledby="size-modal-title"
+    >
+      <div class="modal-shell">
+        <div class="modal-topbar">
+          <span class="modal-eyebrow">SIZE CHART · TƯ VẤN THEO SỐ ĐO 3 VÒNG (CM)</span>
+          <form method="dialog">
+            <button type="submit" class="modal-close-btn" aria-label="Đóng bảng size">
+              ✕
+            </button>
+          </form>
+        </div>
+
+        <div class="size-modal-body">
+          <h1 id="size-modal-title" class="modal-serif-h1">Bảng Size Mơmaid</h1>
+          <p class="modal-desc">
+            Đồ bơi Mơmaid tính chuẩn theo <strong>số đo 3 vòng (cm)</strong> để đảm bảo độ ôm nâng
+            và đường cắt chính xác nhất. Kéo số đo của bạn bên dưới để xem size gợi ý:
+          </p>
+
+          <!-- Official Mơmaid Size Chart Table (live column highlight) -->
+          <div class="size-table-wrap">
+            <table class="size-chart-table" aria-label="Bảng size Mơmaid theo số đo 3 vòng tính bằng cm">
+              <thead>
+                <tr>
+                  <th scope="col">Size</th>
+                  <th scope="col" data-size-col="S">S</th>
+                  <th scope="col" data-size-col="M">M</th>
+                  <th scope="col" data-size-col="L">L</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Vòng 1 <span>(B)</span></th>
+                  <td data-size-col="S">74–82</td>
+                  <td data-size-col="M">82–88</td>
+                  <td data-size-col="L">88–96</td>
+                </tr>
+                <tr>
+                  <th scope="row">Vòng 2 <span>(W)</span></th>
+                  <td data-size-col="S">&lt;64</td>
+                  <td data-size-col="M">64–68</td>
+                  <td data-size-col="L">&lt;72</td>
+                </tr>
+                <tr>
+                  <th scope="row">Vòng 3 <span>(H)</span></th>
+                  <td data-size-col="S">&lt;92</td>
+                  <td data-size-col="M">&lt;94</td>
+                  <td data-size-col="L">&lt;96</td>
+                </tr>
+              </tbody>
+            </table>
+            <span class="size-unit-note">Đơn vị: cm</span>
+          </div>
+
+          <div class="size-controls">
+            <div class="range-group">
+              <div class="range-head">
+                <label for="bust-range">Vòng 1 (Ngực · B)</label>
+                <output id="bust-output" for="bust-range">80 cm</output>
+              </div>
+              <input type="range" id="bust-range" min="70" max="98" value="80" autofocus />
+            </div>
+
+            <div class="range-group">
+              <div class="range-head">
+                <label for="waist-range">Vòng 2 (Eo · W)</label>
+                <output id="waist-output" for="waist-range">62 cm</output>
+              </div>
+              <input type="range" id="waist-range" min="54" max="76" value="62" />
+            </div>
+
+            <div class="range-group">
+              <div class="range-head">
+                <label for="hip-range">Vòng 3 (Hông · H)</label>
+                <output id="hip-output" for="hip-range">89 cm</output>
+              </div>
+              <input type="range" id="hip-range" min="80" max="100" value="89" />
+            </div>
+
+            <fieldset class="fit-pref-group">
+              <legend>Cảm giác mặc mong muốn</legend>
+              <div class="fit-pref-options">
+                <label class="radio-option">
+                  <input type="radio" name="fit-pref" value="snug" checked />
+                  <span>Ôm vừa tôn dáng</span>
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="fit-pref" value="comfy" />
+                  <span>Thoải mái nhẹ nhàng</span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="size-result-panel" aria-live="polite">
+            <div class="size-result-letter" id="recommended-size">S</div>
+            <div class="size-result-copy">
+              <strong id="recommended-headline">Size S dành cho bạn</strong>
+              <p id="recommended-note">
+                Vòng 1: 74–82cm · Vòng 2: &lt;64cm · Vòng 3: &lt;92cm.
+              </p>
+            </div>
+          </div>
+
+          <button type="button" class="btn-noir full-width" id="apply-size-filter-btn">
+            Xem các thiết kế còn size <span id="apply-size-label">S</span> →
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- 3. Slide-Over Shopping Bag & Express Checkout Drawer -->
+    <dialog
+      id="cart-dialog"
+      class="drawer-dialog"
+      closedby="any"
+      aria-labelledby="cart-modal-title"
+    >
+      <div class="drawer-shell">
+        <div class="drawer-header">
+          <div>
+            <span class="modal-eyebrow">SHOPPING BAG</span>
+            <h1 id="cart-modal-title" class="drawer-title">Giỏ hàng của bạn</h1>
+          </div>
+          <form method="dialog">
+            <button type="submit" class="modal-close-btn" aria-label="Đóng giỏ hàng" autofocus>
+              ✕
+            </button>
+          </form>
+        </div>
+
+        <div class="freeship-bar" id="freeship-bar"></div>
+        <div class="drawer-body" id="cart-drawer-body"></div>
+        <div class="drawer-footer" id="cart-drawer-footer"></div>
+      </div>
+    </dialog>
+
+    <!-- 4. Slide-Over Saved Wishlist Drawer -->
+    <dialog
+      id="wishlist-dialog"
+      class="drawer-dialog"
+      closedby="any"
+      aria-labelledby="wishlist-modal-title"
+    >
+      <div class="drawer-shell">
+        <div class="drawer-header">
+          <div>
+            <span class="modal-eyebrow">SAVED SELECTION</span>
+            <h1 id="wishlist-modal-title" class="drawer-title">Danh sách yêu thích</h1>
+          </div>
+          <form method="dialog">
+            <button
+              type="submit"
+              class="modal-close-btn"
+              aria-label="Đóng danh sách yêu thích"
+              autofocus
+            >
+              ✕
+            </button>
+          </form>
+        </div>
+
+        <div class="drawer-body" id="wishlist-drawer-body"></div>
+      </div>
+    </dialog>
+
+    <!-- 5. Mobile Navigation Slide-In Drawer (Left) -->
+    <dialog
+      id="mobile-nav-dialog"
+      class="drawer-dialog drawer-left"
+      closedby="any"
+      aria-labelledby="mobile-nav-title"
+    >
+      <div class="drawer-shell">
+        <div class="drawer-header">
+          <div>
+            <span class="modal-eyebrow">ĐẢO PHÚ QUÝ · SAIGON</span>
+            <h1 id="mobile-nav-title" class="drawer-title">mơ·maid ✧</h1>
+          </div>
+          <form method="dialog">
+            <button type="submit" class="modal-close-btn" aria-label="Đóng menu" autofocus>
+              ✕
+            </button>
+          </form>
+        </div>
+
+        <nav class="mobile-nav-list" aria-label="Điều hướng di động">
+          <a href="#catalog" class="mobile-nav-link" data-close-mobile-nav>Sản Phẩm</a>
+          <a href="#materials" class="mobile-nav-link" data-close-mobile-nav>Chất Liệu &amp; Chế Tác</a>
+          <a href="#about" class="mobile-nav-link" data-close-mobile-nav>Về Mơmaid</a>
+          <a href="#lookbook" class="mobile-nav-link" data-close-mobile-nav>Lookbook</a>
+          <button type="button" class="mobile-nav-link" id="mobile-size-btn">
+            Bảng Size 3 Vòng (cm) →
+          </button>
+        </nav>
+
+        <div class="mobile-nav-footer">
+          <p>In an ocean full of fish, be a mermaid.</p>
+          <a
+            href="https://www.instagram.com/momaid.co/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-link is-accent"
+          >
+            Instagram @momaid.co ↗
+          </a>
+        </div>
+      </div>
+    </dialog>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

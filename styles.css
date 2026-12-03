@@ -938,9 +938,20 @@ a {
   padding: 88px 0;
 }
 
+h1,
+h2,
+h3,
+h4 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
 .section-intro {
   text-align: center;
-  max-width: 620px;
+  max-width: 880px;
   margin: 0 auto 44px;
 }
 
@@ -3134,6 +3145,11 @@ dialog::backdrop {
   }
   .hero-title {
     font-size: clamp(1.95rem, 8vw, 2.45rem);
+  }
+  .hero-copy .eyebrow-light {
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+    margin-bottom: 10px;
   }
   .hero-line-1 {
     white-space: normal;
